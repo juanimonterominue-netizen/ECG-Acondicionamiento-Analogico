@@ -67,6 +67,8 @@ Valores calculados con componentes ideales, a partir de las resistencias y capac
 
 ## Prototipos
 
+> El filtro notch está armado en una **placa perforada**; las demás etapas, en PCB.
+
 | Preamplificador AD620 | Notch |
 |:---:|:---:|
 | <img src="Imagenes/PCB%20ad620.jpeg" width="300"> | <img src="Imagenes/Placa%20Notch.jpeg" width="300"> |
@@ -104,4 +106,4 @@ Más detalle en el [informe del proyecto](Documentaci%C3%B3n/Informe%20-%20ECG.p
 
 ### Mi participación
 
-**Juan Montero:** diseño, armado y prueba de las placas PCB de los filtros pasa altos y pasa bajos en KiCad ([ver archivos](Kicad/)).
+**Juan Montero:** diseño de las placas PCB de los filtros pasa altos y pasa bajos en KiCad ([ver archivos](Kicad/)).
